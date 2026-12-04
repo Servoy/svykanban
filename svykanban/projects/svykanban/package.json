@@ -1,8 +1,10 @@
 {
   "name": "@servoy/svykanban",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "version": "2026.9.1",
   "dependencies": {
-    "tslib": "*",
     "@servoy/jkanban": "<2"
   },
   "license": "MIT",
