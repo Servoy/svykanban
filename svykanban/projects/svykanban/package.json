@@ -3,7 +3,7 @@
   "exports": {
     ".": "./src/public-api.ts"
   },
-  "version": "2026.9.1-pre",
+  "version": "2026.9.1",
   "dependencies": {
     "@servoy/jkanban": "<2"
   },
