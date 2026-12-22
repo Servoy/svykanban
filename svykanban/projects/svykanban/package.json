@@ -1,6 +1,6 @@
 {
   "name": "@servoy/svykanban",
-  "version": "2025.3.1",
+  "version": "2025.3.2-pre",
   "peerDependencies": {
     "@angular/animations": "^19",
     "@angular/common": "^19",
